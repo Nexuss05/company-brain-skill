@@ -1,4 +1,0 @@
-* { box-sizing: border-box; margin: 0; padding: 0; }
-html, body { width: 100%; height: 100%; }
-body { font-family: -apple-system, "SF Pro Display", system-ui, "Segoe UI", sans-serif; -webkit-font-smoothing: antialiased; }
-.mono { font-family: ui-monospace, "SF Mono", Menlo, monospace; }

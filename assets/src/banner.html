@@ -1,38 +1,58 @@
-<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="common.css"><style>
-body { width:1280px; height:640px; background: radial-gradient(1200px 700px at 85% 30%, #1d3a8a 0%, #0d1530 55%, #080c1c 100%); color:#fff; overflow:hidden; position:relative; }
-.left { position:absolute; left:80px; top:150px; width:660px; }
-.kicker { font-size:18px; letter-spacing:.14em; text-transform:uppercase; color:#8fb1ff; font-weight:600; }
-h1 { font-size:84px; line-height:1; font-weight:750; letter-spacing:-0.03em; margin:18px 0 22px; }
-p { font-size:27px; line-height:1.35; color:#c9d6f5; font-weight:400; }
-.chips { margin-top:36px; display:flex; flex-wrap:wrap; gap:10px; }
-.chip { border:1px solid rgba(143,177,255,.35); background:rgba(47,107,255,.12); color:#dce6ff; padding:8px 13px; border-radius:999px; font-size:16px; }
-svg { position:absolute; right:0; top:0; }
-</style></head><body>
-<div class="left">
-  <div class="kicker">Agent skill for software houses</div>
-  <h1>Company Brain</h1>
-  <p>One shared second brain: projects, people and skills, practices and hours. Every AI agent knows your company from the first message.</p>
-  <div class="chips"><span class="chip">Projects &amp; phases</span><span class="chip">Skills &amp; staffing</span><span class="chip">Best practices</span><span class="chip">Worklogs → ticketing</span></div>
-</div>
-<svg width="600" height="640" viewBox="0 0 600 640">
-  <defs>
-    <radialGradient id="g" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#5b8cff" stop-opacity=".9"/><stop offset="1" stop-color="#2f6bff" stop-opacity="0"/></radialGradient>
-  </defs>
-  <g stroke="#6f95ff" stroke-opacity=".38" stroke-width="1.5" fill="none">
-    <path d="M330 320 L190 170"/><path d="M330 320 L470 150"/><path d="M330 320 L520 330"/><path d="M330 320 L460 500"/><path d="M330 320 L200 480"/><path d="M330 320 L150 320"/>
-    <path d="M190 170 L470 150"/><path d="M470 150 L520 330"/><path d="M520 330 L460 500"/><path d="M460 500 L200 480"/><path d="M200 480 L150 320"/><path d="M150 320 L190 170"/>
-    <path d="M190 170 L90 90"/><path d="M470 150 L560 70"/><path d="M520 330 L590 420"/><path d="M200 480 L110 580"/><path d="M460 500 L540 600"/>
-  </g>
-  <circle cx="330" cy="320" r="120" fill="url(#g)" opacity=".55"/>
-  <g font-family="-apple-system, system-ui, sans-serif" font-size="17" fill="#e8eeff" text-anchor="middle">
-    <g><circle cx="330" cy="320" r="54" fill="#2f6bff"/><text x="330" y="315" font-weight="700" font-size="19">vault</text><text x="330" y="337" font-size="14" fill="#cfe0ff">Git · Markdown</text></g>
-    <g><circle cx="190" cy="170" r="38" fill="#14224d" stroke="#5b8cff" stroke-width="2"/><text x="190" y="176">projects</text></g>
-    <g><circle cx="470" cy="150" r="38" fill="#14224d" stroke="#5b8cff" stroke-width="2"/><text x="470" y="156">people</text></g>
-    <g><circle cx="520" cy="330" r="38" fill="#14224d" stroke="#5b8cff" stroke-width="2"/><text x="520" y="336">skills</text></g>
-    <g><circle cx="460" cy="500" r="38" fill="#14224d" stroke="#5b8cff" stroke-width="2"/><text x="460" y="506">hours</text></g>
-    <g><circle cx="200" cy="480" r="38" fill="#14224d" stroke="#5b8cff" stroke-width="2"/><text x="200" y="486">lessons</text></g>
-    <g><circle cx="150" cy="320" r="38" fill="#14224d" stroke="#5b8cff" stroke-width="2"/><text x="150" y="326">clients</text></g>
-    <g fill="#8fb1ff" font-size="13"><circle cx="90" cy="90" r="5" fill="#8fb1ff"/><circle cx="560" cy="70" r="5" fill="#8fb1ff"/><circle cx="590" cy="420" r="5" fill="#8fb1ff"/><circle cx="110" cy="580" r="5" fill="#8fb1ff"/><circle cx="540" cy="600" r="5" fill="#8fb1ff"/></g>
-  </g>
-</svg>
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><link rel="stylesheet" href="style.css">
+<style>
+  body { width: 1280px; height: 640px; }
+  .left { left: 72px; top: 70px; width: 700px; }
+  h1 { margin: 8px 0 14px; }
+  .sub { font-size: 26px; line-height: 1.42; margin-bottom: 26px; }
+  .lines { font-size: 19px; line-height: 1.58; font-weight: 700; margin-top: 18px; }
+  .card { left: 848px; top: 133px; width: 372px; padding: 22px 26px 18px; }
+  .card h3 { font-size: 22px; margin-bottom: 20px; }
+  .card li { list-style: none; font-size: 19px; height: 50px; }
+  .card li:last-child { font-weight: 700; }
+</style></head>
+<body>
+  <div class="layer left">
+    <div class="eyebrow">Claude Code skill</div>
+    <h1>Company Brain</h1>
+    <p class="sub muted">One shared brain for your software house.<br>Every AI session already knows it.</p>
+    <div><span class="pill">Jira</span><span class="pill">Linear</span><span class="pill">GitHub</span><span class="pill">GitLab</span><span class="pill">Azure DevOps</span><span class="pill">YouTrack</span></div>
+    <div><span class="pill v">Git</span><span class="pill v">Obsidian</span><span class="pill v">MCP</span><span class="pill v">macOS</span><span class="pill v">Windows</span><span class="pill v">Linux</span></div>
+    <p class="lines">Projects and phases · people and skills · rotating PMs<br>best practices learned from colleagues · staffing<br>AI sessions turned into worklogs each person confirms</p>
+  </div>
+  <div class="layer box card">
+    <h3>The brain knows</h3>
+    <ul>
+      <li><span class="check"></span>Company rules and phases</li>
+      <li><span class="check"></span>Every project and client</li>
+      <li><span class="check"></span>People, skills and workload</li>
+      <li><span class="check"></span>Practices from the team</li>
+      <li><span class="check"></span>Hours ready for Jira</li>
+      <li><span class="play"></span>Known in every session</li>
+    </ul>
+  </div>
+<script src="dither.js"></script>
+<script>
+  const ctx = backdrop();
+  const hz = noise1(7, 90), hz2 = noise1(11, 40), side = noise1(3, 60);
+  const cx = 1050, cy = 250, R = 275;
+  dither(ctx, (x, y) => {
+    let t = 0;
+    // the planet: lit from the upper left, white inside, violet rim, a fading halo outside
+    const dx = x - cx, dy = y - cy, d = Math.hypot(dx, dy) / R;
+    if (d < 1) {
+      const lit = -(dx * 0.72 + dy * 0.69) / R;
+      t = Math.max(t, clamp(1.05 + 0.95 * lit + 0.55 * (1 - d * d), 1, 2.2));
+    } else {
+      t = Math.max(t, 0.9 * (1 - smooth(1, 1.17, d)));
+    }
+    // ground: a wavy violet horizon, denser towards the bottom edge
+    const h = 548 + 34 * hz(x) + 14 * hz2(x);
+    t = Math.max(t, 1.1 * smooth(h - 26, h + 64, y) + 0.1 * smooth(620, 640, y));
+    // a glow rising on the left edge
+    t = Math.max(t, 0.6 * (1 - smooth(0, 44 + 40 * side(y), x)) * smooth(330, 640, y));
+    return t;
+  });
+  stars(ctx, 70, 42, [0, 0, 1280, 520], [[60, 60, 780, 540], [846, 131, 1222, 520]]);
+</script>
 </body></html>

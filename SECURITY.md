@@ -12,4 +12,4 @@ What the code does on a user's machine, so you can review it:
 
 If you find something that could put users at risk (for example a way to leak credentials, read files outside the vault, or bypass the protected-files guard), please report it privately through **Security → Report a vulnerability** on this repository instead of opening a public issue.
 
-Contributions are welcome as pull requests. Changes are merged only after the owner's review.
+Contributions are welcome as pull requests. The `main` branch is protected: changes are merged only after the owner's review.

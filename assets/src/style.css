@@ -1,0 +1,46 @@
+/* Shared look of the README images: near-black, violet, near-white, Avenir Next, 4 px pixel art. */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { background: #06040e; }
+body {
+  position: relative; overflow: hidden; color: #f4f0ff;
+  font-family: "Avenir Next", Avenir, "Nunito Sans", sans-serif; font-weight: 500;
+  -webkit-font-smoothing: antialiased;
+}
+.backdrop { position: absolute; inset: 0; z-index: 0; }
+.layer { position: absolute; z-index: 1; }
+.mono { font-family: "SF Mono", ui-monospace, Menlo, monospace; font-weight: 400; }
+
+.eyebrow { font-size: 18px; letter-spacing: .01em; text-transform: uppercase; color: #a470ff; }
+h1, h2 { font-weight: 800; }
+h3, b, strong { font-weight: 700; }
+h1 { font-size: 72px; line-height: 1.05; letter-spacing: -.005em; }
+h2 { font-size: 40px; line-height: 1.1; }
+.muted { color: #d6d0f0; }
+.light { color: #b296ff; }
+.violet { color: #7c48ff; }
+
+.pill { display: inline-block; height: 38px; line-height: 34px; padding: 0 14px; border: 2px solid #f4f0ff;
+        border-radius: 19px; font-size: 18px; margin: 0 4px 10px 0; background: #06040e; }
+.pill.v { border-color: #7c48ff; }
+
+/* Boxes: 2 px near-white frame, optional hard violet shadow, square corners. */
+.box { background: #06040e; border: 2px solid #f4f0ff; }
+.box.panel { background: #100b22; }
+.box.shadow { box-shadow: 10px 10px 0 #7c48ff; }
+.box.v { border-color: #7c48ff; }
+
+.check { display: inline-block; width: 22px; height: 22px; background: #7c48ff; position: relative;
+         vertical-align: -4px; margin-right: 14px; }
+.check::after { content: ""; position: absolute; left: 7px; top: 3px; width: 6px; height: 11px;
+                border: solid #f4f0ff; border-width: 0 3px 3px 0; transform: rotate(45deg); }
+.play { display: inline-block; width: 22px; height: 22px; background: #f4f0ff; position: relative;
+        vertical-align: -4px; margin-right: 14px; }
+.play::after { content: ""; position: absolute; left: 7px; top: 4px; border-style: solid;
+               border-width: 7px 0 7px 10px; border-color: transparent transparent transparent #06040e; }
+.sq { display: inline-block; width: 12px; height: 12px; margin-right: 6px; }
+
+.winbar { height: 40px; display: flex; align-items: center; gap: 0; padding: 0 16px;
+          border-bottom: 1px solid #7c48ff; font-size: 14px; }
+.winbar .sq:nth-child(1) { background: #f4f0ff; } .winbar .sq:nth-child(2) { background: #b296ff; }
+.winbar .sq:nth-child(3) { background: #7c48ff; margin-right: 18px; }
+.tag { display: inline-block; background: #06040e; color: #f4f0ff; padding: 4px 12px; font-size: 16px; }

@@ -1,27 +1,30 @@
-<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="common.css"><style>
-body { width:1600px; height:360px; background:#0d1530; color:#fff; position:relative; overflow:hidden; }
-.t { position:absolute; left:60px; top:44px; font-size:30px; font-weight:700; letter-spacing:-0.02em; }
-.s { position:absolute; left:60px; top:88px; font-size:18px; color:#a9b8de; }
-.cmd { position:absolute; left:60px; top:136px; width:1480px; background:#060a18; border:1px solid #24315e; border-radius:14px; padding:18px 24px; font-size:19px; color:#dce6ff; line-height:1.6; }
-.cmd .p { color:#5b8cff; }
-.cmd .c { color:#6e7ca3; }
-.row { position:absolute; left:60px; top:262px; display:flex; gap:12px; }
-.tile { border:1px solid #2a3970; background:#121d40; border-radius:12px; padding:12px 18px; font-size:17px; color:#e8eeff; }
-.tile small { display:block; font-size:13px; color:#8fa0cf; margin-top:2px; }
-.tile.hi { border-color:#2f6bff; background:#173080; }
-</style></head><body>
-<div class="t">Install once, then every colleague's agent knows the company</div>
-<div class="s">Claude Code plugin with hooks, or the plain Agent Skill in any agent that reads SKILL.md.</div>
-<div class="cmd mono"><span class="p">›</span> /plugin marketplace add Nexuss05/company-brain-skill &nbsp;<span class="c"># Claude Code</span><br><span class="p">›</span> /plugin install company-brain@company-brain-skill</div>
-<div class="row">
-  <div class="tile hi">Claude Code<small>plugin + hooks</small></div>
-  <div class="tile">Codex<small>plugin · AGENTS.md</small></div>
-  <div class="tile">Cursor<small>Agent Skill</small></div>
-  <div class="tile">GitHub Copilot<small>Agent Skill</small></div>
-  <div class="tile">Gemini CLI<small>Agent Skill</small></div>
-  <div class="tile">Windsurf<small>Agent Skill</small></div>
-  <div class="tile">OpenCode<small>Agent Skill</small></div>
-  <div class="tile">Claude.ai<small>skill zip</small></div>
-  <div class="tile">Any AI<small>single file</small></div>
-</div>
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><link rel="stylesheet" href="style.css">
+<style>
+  body { width: 1600px; height: 360px; }
+  .left { left: 60px; top: 46px; width: 1300px; }
+  h2 { margin: 6px 0 30px; }
+  .row { display: flex; align-items: center; gap: 14px; height: 70px; }
+  .row .dither-text { font-size: 38px; font-weight: 800; }
+  .dot { width: 8px; height: 8px; background: #7c48ff; margin: 0 8px; }
+</style></head>
+<body>
+  <div class="layer left">
+    <div class="eyebrow">Install · macOS · Windows · Linux</div>
+    <h2>One skill, every agent</h2>
+    <div class="row"><span class="dither-text">Claude Code</span><i class="dot"></i><span class="dither-text">Claude.ai</span><i class="dot"></i><span class="dither-text">Codex</span><i class="dot"></i><span class="dither-text">Cursor</span><i class="dot"></i><span class="dither-text">GitHub Copilot</span></div>
+    <div class="row"><span class="dither-text">Gemini CLI</span><i class="dot"></i><span class="dither-text">Windsurf</span><i class="dot"></i><span class="dither-text">ChatGPT</span></div>
+  </div>
+<script src="dither.js"></script>
+<script>
+  const ctx = backdrop();
+  const n = noise1(5, 50);
+  dither(ctx, (x, y) => {
+    // a dithered corner rising from the bottom right
+    const k = smooth(1290 + 60 * n(y), 1600, x) * smooth(-40, 360, y + 90 * n(x * 0.7));
+    return 2.1 * k + 0.55 * smooth(300, 360, y) * smooth(900, 1600, x);
+  });
+  stars(ctx, 26, 9, [0, 0, 1600, 360], [[50, 30, 1330, 320]]);
+  ditherText();
+</script>
 </body></html>

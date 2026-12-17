@@ -64,7 +64,7 @@ Each company creates its own brain from the skill. The skill is generic; your va
 ### The dashboard
 
 <p align="center">
-  <img src="assets/dashboard.png" alt="Company Brain dashboard with active projects by phase, team load against capacity and confirmed hours by project and person (sample data of a fictional company)" width="100%">
+  <img src="assets/dashboard.png" alt="Company Brain dashboard in dark theme: summary tiles, active projects by phase with health and next step, team load against capacity (sample data of a fictional company)" width="100%">
 </p>
 
 ## Install
@@ -196,6 +196,7 @@ hooks/                        session-start context, edit guard, worklog collect
 mcp-server/                   Dockerfile and guide for the central read-only MCP server (Cloud Run)
 dist/                         single-file version + zip (built by scripts/build-dist.sh)
 tests/                        end-to-end tests (python3 -m unittest)
+assets/                       README images; their HTML sources and render script in assets/src/
 skills/company-brain/
   SKILL.md                    the workflow (always loaded)
   references/
@@ -238,7 +239,7 @@ Claude reads only the reference files that apply to the request in front of it. 
 
 ## Contributing
 
-Issues and pull requests are welcome. Use the **Skill feedback** issue form for wrong suggestions, missing ticketing systems or confusing steps. Run `python3 -m unittest discover -s tests` before opening a pull request. Every pull request runs the tests on macOS, Windows and Ubuntu (Python 3.8 to 3.13); changes are merged after the maintainer's review. See [SECURITY.md](SECURITY.md) for reporting security problems privately.
+Issues and pull requests are welcome. Use the **Skill feedback** issue form for wrong suggestions, missing ticketing systems or confusing steps. Run `python3 -m unittest discover -s tests` before opening a pull request. Every pull request runs the tests on macOS, Windows and Ubuntu (Python 3.8 to 3.13); `main` is protected and changes are merged after the maintainer's review. See [SECURITY.md](SECURITY.md) for reporting security problems privately.
 
 ## Disclaimer
 

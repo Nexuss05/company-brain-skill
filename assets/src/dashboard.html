@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><link rel="stylesheet" href="style.css">
+<style>
+  /* dashboard-shot.png: `brain.py dashboard` of a fictional demo company, dark theme, 1288 × 1110 */
+  body { width: 1600px; height: 1440px; }
+  .head { left: 60px; top: 46px; width: 1100px; }
+  h2 { margin: 6px 0 12px; }
+  .head p { font-size: 19px; line-height: 1.5; }
+  .win { left: 151px; top: 214px; width: 1292px; }
+  .winbar { color: #f4f0ff; }
+  .win img { display: block; width: 1288px; height: 1110px; }
+  .head .mono { font-size: .85em; }
+</style></head>
+<body>
+  <div class="layer head">
+    <div class="eyebrow">Dashboard</div>
+    <h2>The whole company on one page</h2>
+    <p class="muted">Portfolio by phase, team load against capacity, confirmed hours, lessons waiting for approval and the health check.<br>One self-contained HTML file from <span class="mono light">brain.py dashboard</span>, light and dark. Sample data of a fictional company.</p>
+  </div>
+  <div class="layer box panel shadow win">
+    <div class="winbar"><i class="sq"></i><i class="sq"></i><i class="sq"></i>_dashboard/index.html</div>
+    <img src="dashboard-shot.png" alt="">
+  </div>
+<script src="dither.js"></script>
+<script>
+  const ctx = backdrop();
+  const n = noise1(31, 60);
+  dither(ctx, (x, y) => {
+    const h = 1362 + 22 * n(x);
+    return 1.1 * smooth(h - 20, h + 60, y) + 0.12 * smooth(1425, 1440, y);
+  });
+  stars(ctx, 60, 5, [1150, 20, 1600, 190], []);
+  stars(ctx, 16, 6, [0, 220, 140, 1340], []);
+  stars(ctx, 16, 8, [1460, 220, 1600, 1340], []);
+</script>
+</body></html>
