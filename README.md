@@ -11,6 +11,8 @@
   <a href="https://github.com/Nexuss05/company-brain-skill/actions/workflows/test.yml"><img alt="Tests" src="https://github.com/Nexuss05/company-brain-skill/actions/workflows/test.yml/badge.svg"></a>
 </p>
 
+<p align="center"><b>English</b> · <a href="README.it.md">Italiano</a></p>
+
 # Company Brain: a shared second brain for software houses (Claude Code, Codex, Cursor, Copilot…)
 
 **An [Agent Skill](https://agentskills.io) and Claude Code plugin that builds and runs one shared brain for a small or mid-sized software house: company rules, clients, projects and their phases, employee cards with skills, PM changes, best practices learned from colleagues, and hours worked, all in a Git repository of Markdown notes connected to your ticketing system.**

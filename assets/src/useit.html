@@ -16,23 +16,25 @@
   .answer { margin-top: 14px; font-size: 17px; line-height: 1.6; }
   .answer b { font-size: 18px; }
   .answer .muted { font-size: 15px; }
+  :lang(it) h2 { font-size: 40px; }
+  :lang(it) .left { width: 380px; }
 </style></head>
 <body>
   <div class="layer left">
-    <div class="eyebrow">Use it</div>
-    <h2>Just ask</h2>
-    <p class="muted">The brain answers from the vault and keeps it current.</p>
+    <div class="eyebrow" data-it="Come si usa">Use it</div>
+    <h2 data-it="Basta chiedere">Just ask</h2>
+    <p class="muted" data-it="Il brain risponde dal vault e lo tiene aggiornato.">The brain answers from the vault and keeps it current.</p>
   </div>
   <div class="layer box panel shadow chat">
     <div class="winbar"><i class="sq"></i><i class="sq"></i><i class="sq"></i>harbor-fleet — chat</div>
     <div class="body">
-      <div class="ask">Who can join Fleet Portal next week? We need Kubernetes.</div>
-      <div class="who"><i class="mark"></i>Claude <span class="mono">using company-brain</span></div>
+      <div class="ask" data-it="Chi può entrare in Fleet Portal la settimana prossima? Serve Kubernetes.">Who can join Fleet Portal next week? We need Kubernetes.</div>
+      <div class="who"><i class="mark"></i>Claude <span class="mono" data-it="usa company-brain">using company-brain</span></div>
       <div class="answer">
-        <b>Tom Becker fits best.</b><br>
-        1.&nbsp; Tom Becker — kubernetes 4, terraform 4 · 8 h free a week · knows Harbor Logistics<br>
-        2.&nbsp; Daniel Ortiz — kubernetes 3 · already on this project · 8 h free a week<br>
-        <span class="muted">Suggestions from skills, real workload and past projects; Sara (PM) decides. Add Tom to the team?</span>
+        <b data-it="Tom Becker è il più adatto.">Tom Becker fits best.</b><br>
+        <span data-it="1.&nbsp; Tom Becker — kubernetes 4, terraform 4 · 8 h libere a settimana · conosce Harbor Logistics">1.&nbsp; Tom Becker — kubernetes 4, terraform 4 · 8 h free a week · knows Harbor Logistics</span><br>
+        <span data-it="2.&nbsp; Daniel Ortiz — kubernetes 3 · già nel progetto · 8 h libere a settimana">2.&nbsp; Daniel Ortiz — kubernetes 3 · already on this project · 8 h free a week</span><br>
+        <span class="muted" data-it="Suggerimenti da competenze, carico reale e progetti passati; decide Sara (PM). Aggiungo Tom al team?">Suggestions from skills, real workload and past projects; Sara (PM) decides. Add Tom to the team?</span>
       </div>
     </div>
   </div>

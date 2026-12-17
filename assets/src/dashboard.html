@@ -1,7 +1,8 @@
 <!DOCTYPE html>
 <html><head><meta charset="utf-8"><link rel="stylesheet" href="style.css">
 <style>
-  /* dashboard-shot.png: `brain.py dashboard` of a fictional demo company, dark theme, 1288 × 1110 */
+  /* dashboard-shot.png: `brain.py dashboard` of a fictional demo company, dark theme, 1288 × 1110;
+     dashboard-shot.it.png: the same vault with language: it (Italian phases and next steps) */
   body { width: 1600px; height: 1440px; }
   .head { left: 60px; top: 46px; width: 1100px; }
   h2 { margin: 6px 0 12px; }
@@ -14,12 +15,12 @@
 <body>
   <div class="layer head">
     <div class="eyebrow">Dashboard</div>
-    <h2>The whole company on one page</h2>
-    <p class="muted">Portfolio by phase, team load against capacity, confirmed hours, lessons waiting for approval and the health check.<br>One self-contained HTML file from <span class="mono light">brain.py dashboard</span>, light and dark. Sample data of a fictional company.</p>
+    <h2 data-it="Tutta l'azienda in una pagina">The whole company on one page</h2>
+    <p class="muted" data-it="Portfolio per fase, carico del team, ore confermate, lezioni da approvare e controllo dello stato.<br>Un solo file HTML generato da <span class='mono light'>brain.py dashboard</span>, chiaro e scuro. Dati di esempio di un'azienda fittizia.">Portfolio by phase, team load against capacity, confirmed hours, lessons waiting for approval and the health check.<br>One self-contained HTML file from <span class="mono light">brain.py dashboard</span>, light and dark. Sample data of a fictional company.</p>
   </div>
   <div class="layer box panel shadow win">
     <div class="winbar"><i class="sq"></i><i class="sq"></i><i class="sq"></i>_dashboard/index.html</div>
-    <img src="dashboard-shot.png" alt="">
+    <img src="dashboard-shot.png" data-it-src="dashboard-shot.it.png" alt="">
   </div>
 <script src="dither.js"></script>
 <script>

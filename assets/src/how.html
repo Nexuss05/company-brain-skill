@@ -32,54 +32,54 @@
 </style></head>
 <body>
   <div class="layer head">
-    <div class="eyebrow">How it fits together</div>
-    <h2>One vault, every agent</h2>
-    <p class="muted">One Git repository of Markdown notes. Agents read a little and write as the work moves;<br>hours reach the ticketing system only after the person confirms them.</p>
+    <div class="eyebrow" data-it="Come funziona">How it fits together</div>
+    <h2 data-it="Un vault, ogni agente">One vault, every agent</h2>
+    <p class="muted" data-it="Un repository Git di note Markdown. Gli agenti leggono poco e scrivono mentre il lavoro avanza;<br>le ore arrivano al ticketing solo dopo la conferma della persona.">One Git repository of Markdown notes. Agents read a little and write as the work moves;<br>hours reach the ticketing system only after the person confirms them.</p>
   </div>
 
   <div class="layer box v col agents">
-    <h3>AI agents of each colleague</h3>
+    <h3 data-it="Gli agenti AI di ogni collega">AI agents of each colleague</h3>
     <div class="mono">Claude Code (hooks) · Codex · Cursor · Copilot</div>
-    <div class="step"><i class="num">1</i><div><b>Session start</b><span>Who you are, the project of this folder, phase, PM, next step, ticket from the branch, team practices.</span></div></div>
-    <div class="step"><i class="num">2</i><div><b>While working</b><span>Status and log updated, decisions recorded, lessons proposed, staffing questions answered.</span></div></div>
-    <div class="step"><i class="num">3</i><div><b>Session end</b><span>Hours drafted from the session (never the conversation), vault committed and pushed.</span></div></div>
-    <div class="step"><i class="num">4</i><div><b>Next morning</b><span>The person confirms yesterday's draft in a minute; only then can it be pushed.</span></div></div>
+    <div class="step"><i class="num">1</i><div><b data-it="Inizio sessione">Session start</b><span data-it="Chi sei, il progetto di questa cartella, fase, PM, prossimo passo, ticket dal branch, pratiche del team.">Who you are, the project of this folder, phase, PM, next step, ticket from the branch, team practices.</span></div></div>
+    <div class="step"><i class="num">2</i><div><b data-it="Durante il lavoro">While working</b><span data-it="Stato e log aggiornati, decisioni registrate, lezioni proposte, risposte sullo staffing.">Status and log updated, decisions recorded, lessons proposed, staffing questions answered.</span></div></div>
+    <div class="step"><i class="num">3</i><div><b data-it="Fine sessione">Session end</b><span data-it="Bozza delle ore dalla sessione (mai la conversazione), commit e push del vault.">Hours drafted from the session (never the conversation), vault committed and pushed.</span></div></div>
+    <div class="step"><i class="num">4</i><div><b data-it="La mattina dopo">Next morning</b><span data-it="La persona conferma la bozza di ieri in un minuto; solo allora si può inviare.">The person confirms yesterday's draft in a minute; only then can it be pushed.</span></div></div>
   </div>
 
   <div class="layer box panel shadow col vault">
-    <h3>The vault</h3>
+    <h3 data-it="Il vault">The vault</h3>
     <div class="mono">Git · Markdown · Obsidian</div>
-    <div class="row"><span class="mono">CLAUDE.md, INDEX.md</span><span>rules for agents</span></div>
-    <div class="row"><span class="mono">company/</span><span>rules · standards · phases</span></div>
-    <div class="row"><span class="mono">clients/</span><span>one card per client</span></div>
-    <div class="row"><span class="mono">projects/&lt;CODE&gt;/</span><span>STATUS · LOG · decisions</span></div>
-    <div class="row"><span class="mono">people/</span><span>skills 1–5 · capacity</span></div>
-    <div class="row"><span class="mono">playbooks/</span><span>one per project type</span></div>
-    <div class="row"><span class="mono">lessons/</span><span>practices and their author</span></div>
-    <div class="row"><span class="mono">worklog/</span><span>confirmed hours</span></div>
-    <div class="row"><span class="mono">_portfolio, _roster</span><span>generated digests</span></div>
+    <div class="row"><span class="mono">CLAUDE.md, INDEX.md</span><span data-it="regole per gli agenti">rules for agents</span></div>
+    <div class="row"><span class="mono">company/</span><span data-it="regole · standard · fasi">rules · standards · phases</span></div>
+    <div class="row"><span class="mono">clients/</span><span data-it="una scheda per cliente">one card per client</span></div>
+    <div class="row"><span class="mono">projects/&lt;CODE&gt;/</span><span data-it="STATUS · LOG · decisioni">STATUS · LOG · decisions</span></div>
+    <div class="row"><span class="mono">people/</span><span data-it="competenze · capacità">skills 1–5 · capacity</span></div>
+    <div class="row"><span class="mono">playbooks/</span><span data-it="per tipo di progetto">one per project type</span></div>
+    <div class="row"><span class="mono">lessons/</span><span data-it="pratiche con l'autore">practices and their author</span></div>
+    <div class="row"><span class="mono">worklog/</span><span data-it="ore confermate">confirmed hours</span></div>
+    <div class="row"><span class="mono">_portfolio, _roster</span><span data-it="riepiloghi generati">generated digests</span></div>
   </div>
 
   <div class="layer box v col tick">
-    <h3>Ticketing system</h3>
-    <div class="mono">chosen at setup · MCP or REST</div>
-    <div><span class="chip">Jira</span><span class="chip">Linear</span><span class="chip">GitHub</span><span class="chip">GitLab</span><span class="chip">Azure DevOps</span><span class="chip">YouTrack</span><span class="chip v">your own system</span></div>
-    <div class="flow"><b>→</b> confirmed worklogs, comments, transitions<br><b>←</b> tickets, assignees, open work for staffing</div>
+    <h3 data-it="Sistema di ticketing">Ticketing system</h3>
+    <div class="mono" data-it="scelto all'avvio · MCP o REST">chosen at setup · MCP or REST</div>
+    <div><span class="chip">Jira</span><span class="chip">Linear</span><span class="chip">GitHub</span><span class="chip">GitLab</span><span class="chip">Azure DevOps</span><span class="chip">YouTrack</span><span class="chip v" data-it="il vostro sistema">your own system</span></div>
+    <div class="flow" data-it="<b>→</b> ore confermate, commenti, cambi di stato<br><b>←</b> ticket, assegnatari, lavoro aperto per lo staffing"><b>→</b> confirmed worklogs, comments, transitions<br><b>←</b> tickets, assignees, open work for staffing</div>
   </div>
 
   <div class="layer box v col mcp">
-    <h3>MCP server + dashboard</h3>
-    <div class="mono">read-only · stdio or Cloud Run with a token</div>
+    <h3 data-it="Server MCP + dashboard">MCP server + dashboard</h3>
+    <div class="mono" data-it="sola lettura · stdio o Cloud Run con token">read-only · stdio or Cloud Run with a token</div>
     <div class="tools mono">brain_overview · project_status · find_people<br>team_load · lessons_for · hours_report</div>
   </div>
 
-  <div class="lbl" style="left:500px;top:338px">context</div>
-  <div class="lbl" style="left:504px;top:458px">writes</div>
-  <div class="lbl" style="left:1040px;top:308px">hours</div>
-  <div class="lbl" style="left:1040px;top:414px">tickets</div>
-  <div class="lbl" style="left:1040px;top:588px">reads</div>
+  <div class="lbl" style="left:494px;top:338px" data-it="contesto">context</div>
+  <div class="lbl" style="left:504px;top:458px" data-it="scrive">writes</div>
+  <div class="lbl" style="left:1040px;top:308px" data-it="ore">hours</div>
+  <div class="lbl" style="left:1040px;top:414px" data-it="ticket">tickets</div>
+  <div class="lbl" style="left:1040px;top:588px" data-it="legge">reads</div>
 
-  <div class="layer foot muted">Hosting: Bitbucket · GitHub · GitLab · NAS · Cloud Run for the MCP server &nbsp;·&nbsp; Python 3.8+ standard library &nbsp;·&nbsp; macOS · Windows · Linux</div>
+  <div class="layer foot muted" data-it="Hosting: Bitbucket · GitHub · GitLab · NAS · Cloud Run per il server MCP &nbsp;·&nbsp; Python 3.8+, solo libreria standard &nbsp;·&nbsp; macOS · Windows · Linux">Hosting: Bitbucket · GitHub · GitLab · NAS · Cloud Run for the MCP server &nbsp;·&nbsp; Python 3.8+ standard library &nbsp;·&nbsp; macOS · Windows · Linux</div>
   <div class="layer gh"><span class="tag">github.com/Nexuss05/company-brain-skill</span></div>
 
 <script src="dither.js"></script>

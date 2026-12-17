@@ -4,6 +4,14 @@ const INK = {
   bg: "#06040e", violet: "#7c48ff", white: "#f4f0ff",
   light: "#b296ff", muted: "#d6d0f0", panel: "#100b22",
 };
+// Language: render.sh opens every page as name.html?lang=en and name.html?lang=it.
+// An element with data-it gets that HTML in place of its English content; an img with data-it-src swaps its source.
+const LANG = new URLSearchParams(location.search).get("lang") || "en";
+if (LANG !== "en") {
+  document.documentElement.lang = LANG;
+  document.querySelectorAll("[data-" + LANG + "]").forEach((el) => { el.innerHTML = el.getAttribute("data-" + LANG); });
+  document.querySelectorAll("[data-" + LANG + "-src]").forEach((el) => { el.src = el.getAttribute("data-" + LANG + "-src"); });
+}
 const BAYER = [[0, 8, 2, 10], [12, 4, 14, 6], [3, 11, 1, 9], [15, 7, 13, 5]];
 
 function rng(seed) {
