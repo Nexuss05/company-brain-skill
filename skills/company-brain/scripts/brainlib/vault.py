@@ -54,7 +54,7 @@ def days_between(a, b):
 
 
 def slugify(text, upper=False):
-    """ASCII file-safe id: 'Caffè Roma Srl' -> 'caffe-roma-srl'."""
+    """ASCII file-safe id: 'Ångström Systems AB' -> 'angstrom-systems-ab'."""
     t = unicodedata.normalize("NFKD", str(text)).encode("ascii", "ignore").decode("ascii")
     t = re.sub(r"[^A-Za-z0-9]+", "-", t).strip("-")
     t = re.sub(r"-{2,}", "-", t)
