@@ -3,6 +3,11 @@
 </p>
 
 <p align="center">
+  <a href="README.md"><img alt="English" src="https://img.shields.io/badge/English-555?style=for-the-badge"></a>
+  <img alt="Italiano" src="https://img.shields.io/badge/Italiano-7c48ff?style=for-the-badge">
+</p>
+
+<p align="center">
   <a href="LICENSE"><img alt="Licenza: MIT" src="https://img.shields.io/badge/license-MIT-blue"></a>
   <img alt="Skill per Claude Code" src="https://img.shields.io/badge/Claude%20Code-skill%20%2B%20plugin-8A5CFF">
   <img alt="Ticketing" src="https://img.shields.io/badge/ticketing-Jira%20%7C%20Linear%20%7C%20GitHub%20%7C%20GitLab%20%7C%20Azure%20DevOps%20%7C%20YouTrack%20%7C%20custom-black">
@@ -10,8 +15,6 @@
   <img alt="macOS, Windows, Linux" src="https://img.shields.io/badge/runs%20on-macOS%20%7C%20Windows%20%7C%20Linux-555">
   <a href="https://github.com/Nexuss05/company-brain-skill/actions/workflows/test.yml"><img alt="Test" src="https://github.com/Nexuss05/company-brain-skill/actions/workflows/test.yml/badge.svg"></a>
 </p>
-
-<p align="center"><a href="README.md">English</a> · <b>Italiano</b></p>
 
 # Company Brain: il secondo cervello condiviso per software house (Claude Code, Codex, Cursor, Copilot…)
 
