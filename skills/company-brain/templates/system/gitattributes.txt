@@ -1,0 +1,9 @@
+# Keep every note with Unix line endings on macOS, Linux and Windows alike,
+# so the same file never shows up as changed just because a colleague uses another OS.
+* text=auto eol=lf
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.pdf binary
+*.zip binary

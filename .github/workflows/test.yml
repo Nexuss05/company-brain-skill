@@ -1,0 +1,41 @@
+name: test
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    name: ${{ matrix.os }} · Python ${{ matrix.python }}
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, macos-latest, windows-latest]
+        python: ["3.9", "3.13"]
+        include:
+          - os: ubuntu-22.04
+            python: "3.8"
+          - os: windows-latest
+            python: "3.8"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Unit and end-to-end tests
+        run: python -m unittest discover -s tests -v
+      - name: Hook runner (sh, as Claude Code runs it; Git Bash on Windows)
+        shell: bash
+        run: |
+          export COMPANY_BRAIN_HOME="$RUNNER_TEMP/cb-home"
+          echo '{"cwd":"."}' | sh hooks/run.sh session-start
+          mkdir -p "$COMPANY_BRAIN_HOME"
+          python skills/company-brain/scripts/brain.py init "$RUNNER_TEMP/Example Brain" --company "Example" --ticketing none
+          python skills/company-brain/scripts/brain.py --vault "$RUNNER_TEMP/Example Brain" setup --person dev
+          echo '{"cwd":"."}' | sh hooks/run.sh session-start
+          echo '{"tool_input":{"file_path":"x"}}' | sh hooks/run.sh pre-tool

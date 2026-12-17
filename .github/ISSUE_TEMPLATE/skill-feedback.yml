@@ -1,0 +1,43 @@
+name: Skill feedback
+description: Something in the skill, the scripts or the vault templates was wrong, missing or unhelpful.
+title: "[Feedback] <category>: <short summary>"
+labels: ["feedback"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks! Please don't include company data, employee names, client names, ticket contents or credentials.
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options:
+        - Vault setup (bootstrap, templates, update)
+        - Ticketing provider (mapping, worklog push)
+        - Worklog (hours wrong, missing, attributed to the wrong project)
+        - Staffing suggestion (wrong or unfair ranking)
+        - Best practices / lessons
+        - PM handover
+        - Hooks (slow, noisy, blocked an edit by mistake)
+        - MCP server or dashboard
+        - Install or trigger problem
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: said
+    attributes:
+      label: What the skill said or did
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What should have happened
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Skill version, agent and OS
+      placeholder: "e.g. 1.0.0, Claude Code / Codex / Cursor, macOS / Windows / Linux"

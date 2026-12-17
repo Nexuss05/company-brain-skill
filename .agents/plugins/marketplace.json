@@ -1,0 +1,12 @@
+{
+  "name": "company-brain-skill",
+  "interface": { "displayName": "Company Brain" },
+  "plugins": [
+    {
+      "name": "company-brain",
+      "source": { "source": "local", "path": "./" },
+      "policy": { "installation": "AVAILABLE", "authentication": "ON_INSTALL" },
+      "category": "Productivity"
+    }
+  ]
+}

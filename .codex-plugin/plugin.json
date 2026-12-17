@@ -1,0 +1,22 @@
+{
+  "name": "company-brain",
+  "version": "1.0.0",
+  "description": "A shared second brain for software houses: company rules, clients, projects and employee skill cards in one Git vault, project phases, worklog to your ticketing system, PM handover, best practices and staffing suggestions.",
+  "author": { "name": "Nexuss05", "url": "https://github.com/Nexuss05" },
+  "homepage": "https://github.com/Nexuss05/company-brain-skill",
+  "repository": "https://github.com/Nexuss05/company-brain-skill",
+  "license": "MIT",
+  "keywords": ["second-brain", "software-house", "project-management", "staffing", "worklog", "jira", "linear", "github", "gitlab"],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Company Brain",
+    "shortDescription": "Shared AI-ready brain for a software house",
+    "longDescription": "Creates and maintains a company vault (rules, clients, projects, people, skills, playbooks) that every AI session reads in a few hundred tokens. Tracks project phases, logs work and pushes worklogs to Jira, Linear, GitHub, GitLab, Azure DevOps, YouTrack or your own ticketing system, writes PM handovers, turns one developer's lessons into team best practices and suggests who can join a project.",
+    "developerName": "Nexuss05",
+    "category": "Productivity",
+    "capabilities": ["Read", "Write"],
+    "websiteURL": "https://github.com/Nexuss05/company-brain-skill",
+    "defaultPrompt": ["Set up our company brain.", "Where are we on this project?", "Who is free to join this project?"],
+    "brandColor": "#2F6BFF"
+  }
+}

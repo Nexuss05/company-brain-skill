@@ -1,0 +1,19 @@
+# Ticketing system. Provider guides: _system/guides/ticketing/<provider>.md
+provider: {{TICKETING}}           # jira | linear | github | gitlab | azure-devops | youtrack | custom | none
+access: {{TICKETING_ACCESS}}      # mcp (the agent uses the provider's MCP server) | rest (brain.py pushes worklogs) | cli
+site: "{{TICKETING_SITE}}"
+key_pattern: '{{KEY_PATTERN}}'    # how ticket keys look; used on branch names and messages
+
+worklog:
+  enabled: true                   # false turns off automatic collection for everyone
+  push: confirm                   # confirm (the person reviews the daily draft) | auto | off
+  idle_minutes: 15                # a pause longer than this does not count
+  rounding_minutes: 15
+  min_minutes: 15                 # shorter entries are dropped from the draft
+  internal_issue: ""              # ticket for work without a ticket (optional)
+
+rest:                             # only for access: rest
+  api_version: 3                  # Jira: 3 Cloud, 2 Data Center
+  endpoint: ""                    # custom provider: POST target
+  token_env: {{TOKEN_ENV}}      # name of the environment variable holding the token
+  user_env: TICKETING_USER        # Jira Cloud: the account email

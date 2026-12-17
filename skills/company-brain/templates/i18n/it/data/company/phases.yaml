@@ -1,0 +1,14 @@
+# Fasi del progetto, in ordine, con la condizione che chiude ognuna. Solo admin.
+# Gli id restano in inglese (li leggono gli script); le etichette sono in italiano.
+phases:
+  - {id: discovery, label: Discovery, gate: "Perimetro e obiettivi concordati con il cliente; deciso se procedere"}
+  - {id: analysis, label: Analisi, gate: "Backlog con stime accettato; contratto o SOW firmato"}
+  - {id: design, label: Design, gate: "Architettura e design principali approvati"}
+  - {id: development, label: Sviluppo, gate: "Perimetro della release completo, codice rivisto, CI verde"}
+  - {id: qa, label: QA, gate: "Nessun bug bloccante o critico aperto"}
+  - {id: uat, label: Collaudo cliente, gate: "Approvazione del cliente"}
+  - {id: release, label: Rilascio, gate: "Stabile in produzione; passaggio all'assistenza fatto"}
+  - {id: maintenance, label: Manutenzione, gate: "Contratto concluso"}
+  - {id: closed, label: Chiuso, gate: ""}
+special:
+  - {id: on-hold, label: In pausa}

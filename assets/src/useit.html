@@ -1,0 +1,33 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="common.css"><style>
+body { width:1600px; height:560px; background:#f6f8fc; color:#141a2b; position:relative; overflow:hidden; }
+.win { position:absolute; left:60px; top:40px; width:1480px; height:480px; background:#fff; border:1px solid #dde3ee; border-radius:18px; box-shadow:0 10px 40px rgba(20,30,60,.08); overflow:hidden; }
+.bar { height:44px; border-bottom:1px solid #eef1f6; display:flex; align-items:center; padding:0 18px; gap:8px; font-size:14px; color:#7a8498; }
+.dot { width:12px; height:12px; border-radius:50%; background:#e3e7ef; }
+.body { padding:26px 40px; }
+.user { margin-left:auto; width:max-content; max-width:900px; background:#2f6bff; color:#fff; padding:14px 20px; border-radius:18px 18px 4px 18px; font-size:19px; }
+.ai { margin-top:22px; font-size:17.5px; line-height:1.5; max-width:1240px; }
+.ai .tag { font-size:13px; color:#2f6bff; font-weight:600; letter-spacing:.04em; text-transform:uppercase; margin-bottom:8px; }
+table { border-collapse:collapse; margin:12px 0 14px; font-size:16px; width:100%; }
+th { text-align:left; color:#5a6478; font-weight:600; border-bottom:1px solid #cfd6e3; padding:7px 10px; }
+td { border-bottom:1px solid #eef1f6; padding:8px 10px; vertical-align:top; }
+td.n { font-variant-numeric:tabular-nums; }
+.muted { color:#5a6478; }
+</style></head><body>
+<div class="win">
+  <div class="bar"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span style="margin-left:10px">~/code/harbor-fleet · feature/FLEET-112-telemetry</span></div>
+  <div class="body">
+    <div class="user">Who can join Fleet Portal for two weeks of Kubernetes and Terraform work, about 16 h a week?</div>
+    <div class="ai">
+      <div class="tag">Company Brain · staffing suggest</div>
+      Ranked by skills, free time this week (allocation vs confirmed hours, open tickets) and past work:
+      <table>
+        <tr><th>Person</th><th>Score</th><th>Why</th></tr>
+        <tr><td><b>Tom Becker</b> · DevOps engineer</td><td class="n">0.82</td><td>kubernetes 4, terraform 4 · 8 h free/wk · 2 devops-platform projects · knows Harbor Logistics</td></tr>
+        <tr><td><b>Daniel Ortiz</b> · Backend engineer</td><td class="n">0.71</td><td>kubernetes 3 (+0.5 from lesson L-0001), terraform — · already on this project · 8 h free/wk</td></tr>
+        <tr><td><b>Priya Shah</b> · ML engineer</td><td class="n">0.44</td><td>kubernetes 2 · 4 h free/wk · on Clinical Assistant until March</td></tr>
+      </table>
+      <span class="muted">Tom fits best but is half booked on Data Lake; moving 10% there for two weeks would cover it. These are suggestions: Sara (PM) decides. Want me to add the chosen person to the project team?</span>
+    </div>
+  </div>
+</div>
+</body></html>

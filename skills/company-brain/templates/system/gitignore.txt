@@ -1,0 +1,8 @@
+# Company Brain
+_dashboard/
+.brain/
+*.tmp-brain
+.DS_Store
+.obsidian/workspace*
+.obsidian/cache
+Thumbs.db

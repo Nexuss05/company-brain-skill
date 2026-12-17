@@ -1,0 +1,29 @@
+# Company Brain settings. Admins only (this file is protected).
+company: "{{COMPANY}}"
+language: {{LANGUAGE}}            # en | it — language of notes and answers
+created: {{TODAY}}
+brain_version: {{VERSION}}
+hosting: {{HOSTING}}              # git | nas | gcp-mcp (Git + central read-only MCP server)
+
+sync:                             # what the hooks do with Git (hosting: git or gcp-mcp)
+  auto_pull: true                 # pull at session start
+  auto_commit: true               # commit vault changes at session end
+  auto_push: {{AUTO_PUSH}}        # push them
+
+admins: []                        # person ids who can change protected files
+approvers:
+  company: []                     # can promote a lesson to a company rule
+  playbook: []                    # can promote a lesson to a playbook (tech leads)
+
+project_types: [web-app, mobile-app, backend-api, ai-ml, data-pipeline, security-audit, devops-platform, maintenance]
+
+staffing:
+  weights: {skills: 0.5, availability: 0.3, experience: 0.2}
+  window_days: 14                 # how far back confirmed hours count as real load
+stale_status_days: 14             # health warns when a STATUS.md is older than this
+
+context:
+  practices: 5                    # practices shown at session start
+  show_outside_projects: false    # also print the company line in folders that are not projects
+
+protected: [CLAUDE.md, AGENTS.md, INDEX.md, README.md, brain.yaml, _system/, company/, integrations/, playbooks/]

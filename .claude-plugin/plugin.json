@@ -1,0 +1,10 @@
+{
+  "name": "company-brain",
+  "version": "1.0.0",
+  "description": "A shared second brain for software houses: one Git-backed vault with company rules, clients, projects and employee skill cards that every AI session already knows. Automatic task log and worklog pushed to your ticketing system (Jira, Linear, GitHub, GitLab, Azure DevOps, YouTrack or your own), project phases, rotating PMs with automatic handover, best practices learned from one developer and suggested to the next, and staffing suggestions based on skills and real workload.",
+  "author": { "name": "Nexuss05", "url": "https://github.com/Nexuss05" },
+  "homepage": "https://github.com/Nexuss05/company-brain-skill",
+  "repository": "https://github.com/Nexuss05/company-brain-skill",
+  "license": "MIT",
+  "keywords": ["second-brain", "knowledge-base", "software-house", "project-management", "staffing", "skills-matrix", "worklog", "time-tracking", "jira", "linear", "github", "gitlab", "obsidian", "mcp", "skill"]
+}

@@ -1,0 +1,12 @@
+# Changes to how the brain works need an admin's review.
+# Replace @your-admin with real usernames (GitHub/GitLab: users or teams; Bitbucket: see references/deploy.md).
+/CLAUDE.md        @your-admin
+/AGENTS.md        @your-admin
+/INDEX.md         @your-admin
+/README.md        @your-admin
+/brain.yaml       @your-admin
+/_system/         @your-admin
+/company/         @your-admin
+/integrations/    @your-admin
+/playbooks/       @your-admin
+/CODEOWNERS       @your-admin

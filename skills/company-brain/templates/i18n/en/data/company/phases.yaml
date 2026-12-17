@@ -1,0 +1,13 @@
+# Project phases, in order, with the gate that closes each one. Admins only.
+phases:
+  - {id: discovery, label: Discovery, gate: "Scope and goals agreed with the client; go/no-go decided"}
+  - {id: analysis, label: Analysis, gate: "Backlog with estimates accepted; contract or SOW signed"}
+  - {id: design, label: Design, gate: "Architecture and key designs approved"}
+  - {id: development, label: Development, gate: "Release scope complete, code reviewed, CI green"}
+  - {id: qa, label: QA, gate: "No open blocker or critical bug"}
+  - {id: uat, label: UAT, gate: "Client sign-off"}
+  - {id: release, label: Release, gate: "Stable in production; handover to support done"}
+  - {id: maintenance, label: Maintenance, gate: "Contract ended"}
+  - {id: closed, label: Closed, gate: ""}
+special:
+  - {id: on-hold, label: On hold}

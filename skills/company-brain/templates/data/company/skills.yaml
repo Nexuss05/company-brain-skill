@@ -1,0 +1,16 @@
+# Skill taxonomy. People use these names in the `skills` of their card, with a level:
+# 1 basic · 2 working · 3 autonomous · 4 expert · 5 company reference.
+# Add skills freely: lowercase, hyphens instead of spaces.
+levels: {1: basic, 2: working, 3: autonomous, 4: expert, 5: reference}
+areas:
+  ai-ml: [llm, rag, agents, prompt-engineering, mlops, pytorch, tensorflow, computer-vision, nlp, data-science]
+  devops: [ci-cd, docker, kubernetes, terraform, ansible, aws, gcp, azure, observability, linux, networking]
+  security: [appsec, pentest, threat-modeling, iam, owasp, cloud-security, secure-code-review, compliance, incident-response]
+  fullstack: [typescript, javascript, node, python, react, nextjs, sql, rest, graphql]
+  frontend: [html-css, javascript, typescript, react, vue, angular, nextjs, svelte, accessibility, design-systems]
+  backend: [java, spring, kotlin, python, fastapi, django, node, go, rust, dotnet, php, laravel, sql, postgres, mysql, mongodb, redis, messaging, microservices]
+  mobile: [swift, swiftui, kotlin, android, react-native, flutter, app-store-release, play-store-release]
+  data: [sql, etl, airflow, dbt, spark, kafka, bigquery, snowflake, data-modeling, analytics, power-bi]
+  qa: [test-automation, playwright, cypress, selenium, unit-testing, performance-testing, manual-testing, accessibility-testing]
+  pm: [scrum, kanban, estimation, client-communication, requirements, risk-management, budgeting]
+  design: [ux, ui, figma, prototyping, user-research, design-systems]

@@ -1,0 +1,83 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="common.css"><style>
+body { width:1600px; height:760px; background:#f6f8fc; color:#141a2b; position:relative; overflow:hidden; }
+h2 { position:absolute; left:60px; top:40px; font-size:34px; font-weight:700; letter-spacing:-0.02em; }
+.sub { position:absolute; left:60px; top:88px; font-size:19px; color:#5a6478; }
+.box { position:absolute; background:#fff; border:1.5px solid #d9dfeb; border-radius:18px; padding:22px 24px; box-shadow:0 6px 24px rgba(20,30,60,.06); }
+.box h3 { font-size:21px; font-weight:700; margin-bottom:6px; }
+.box .s { font-size:15px; color:#5a6478; margin-bottom:14px; }
+.vault { left:560px; top:170px; width:480px; height:500px; border:2px solid #2f6bff; }
+.vault h3 { color:#2f6bff; }
+.tree { font-size:15.5px; line-height:2.05; }
+.tree b { font-weight:600; }
+.tree span { color:#7a8498; }
+.agents { left:60px; top:185px; width:400px; height:440px; }
+.tick { position:absolute; left:60px; top:670px; width:400px; }
+.mcp { left:1140px; top:490px; width:400px; height:180px; }
+.ticket { left:1140px; top:170px; width:400px; height:290px; }
+.step { display:flex; gap:12px; margin:12px 0; font-size:16px; line-height:1.4; }
+.n { flex:0 0 26px; height:26px; border-radius:50%; background:#eaf0ff; color:#2f6bff; font-weight:700; font-size:14px; display:flex; align-items:center; justify-content:center; }
+.pill { display:inline-block; font-size:14px; border:1px solid #d9dfeb; border-radius:999px; padding:4px 10px; margin:0 6px 8px 0; background:#fafbfe; }
+.pill.hi { border-color:#2f6bff; color:#2f6bff; background:#eef3ff; }
+.lbl { position:absolute; font-size:14px; color:#2f6bff; font-weight:600; background:#f6f8fc; padding:2px 8px; border-radius:6px; }
+svg { position:absolute; left:0; top:0; }
+.foot { position:absolute; left:60px; bottom:36px; font-size:15px; color:#7a8498; }
+</style></head><body>
+<h2>How Company Brain works</h2>
+<div class="sub">One Git repository of Markdown notes. Agents read a little, write as work happens, and hours reach the ticketing system after the person confirms them.</div>
+<svg width="1600" height="760">
+  <defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2f6bff"/></marker></defs>
+  <g stroke="#2f6bff" stroke-width="2.5" fill="none" marker-end="url(#a)">
+    <path d="M462 330 L552 330"/>
+    <path d="M552 430 L462 430"/>
+    <path d="M1042 300 L1132 300"/>
+    <path d="M1132 380 L1042 380"/>
+    <path d="M1042 590 L1132 590"/>
+  </g>
+</svg>
+<div class="lbl" style="left:468px;top:300px">write</div>
+<div class="lbl" style="left:468px;top:440px">context</div>
+<div class="lbl" style="left:1046px;top:270px">hours</div>
+<div class="lbl" style="left:1046px;top:390px">tickets</div>
+<div class="lbl" style="left:1046px;top:560px">read</div>
+
+<div class="box agents">
+  <h3>AI agents of each colleague</h3>
+  <div class="s">Claude Code (with hooks) · Codex · Cursor · Copilot</div>
+  <div class="step"><div class="n">1</div><div><b>Session start:</b> who you are, the project of this folder, phase, PM, next step, ticket from the branch, team practices</div></div>
+  <div class="step"><div class="n">2</div><div><b>While working:</b> status and log updated, decisions, lessons proposed, staffing questions answered</div></div>
+  <div class="step"><div class="n">3</div><div><b>Session end:</b> hours drafted from the session, vault committed and pushed</div></div>
+  <div class="step"><div class="n">4</div><div><b>Next morning:</b> the person confirms yesterday's draft in one minute</div></div>
+</div>
+
+<div class="box vault">
+  <h3>The vault (Git · Markdown · Obsidian)</h3>
+  <div class="s">YAML front matter is the truth; generated digests keep context small.</div>
+  <div class="tree mono">
+  <b>CLAUDE.md</b> · <b>INDEX.md</b> <span>rules for agents</span><br>
+  <b>brain.yaml</b> <span>settings · admins (protected)</span><br>
+  <b>company/</b> <span>rules · standards · phases</span><br>
+  <b>clients/</b> <span>client cards</span><br>
+  <b>projects/&lt;CODE&gt;/</b> <span>STATUS · LOG · decisions</span><br>
+  <b>people/</b> <span>cards · skills 1–5 · capacity</span><br>
+  <b>playbooks/</b> <span>one per project type</span><br>
+  <b>lessons/</b> <span>practices with their author</span><br>
+  <b>worklog/</b> <span>confirmed hours</span><br>
+  <b>_portfolio · _roster</b> <span>generated digests</span>
+  </div>
+</div>
+
+<div class="box ticket">
+  <h3>Ticketing system</h3>
+  <div class="s">Chosen at setup · MCP or REST · a 7-operation contract</div>
+  <span class="pill hi">Jira</span><span class="pill">Linear</span><span class="pill">GitHub Issues</span><span class="pill">GitLab</span><span class="pill">Azure DevOps</span><span class="pill">YouTrack</span><span class="pill hi">Your in-house system</span>
+  <div class="step" style="margin-top:14px"><div class="n">→</div><div>confirmed worklogs, comments, transitions</div></div>
+  <div class="step"><div class="n">←</div><div>tickets, assignees, open work for staffing</div></div>
+</div>
+
+<div class="box mcp">
+  <h3>Read-only MCP server + dashboard</h3>
+  <div class="s">Local stdio or Cloud Run with a token</div>
+  <span class="pill">brain_overview</span><span class="pill">project_status</span><span class="pill">find_people</span><span class="pill">team_load</span><span class="pill">lessons_for</span><span class="pill">hours_report</span>
+</div>
+<div class="foot">Hosting: Bitbucket · GitHub · GitLab · NAS · Google Cloud Run (MCP). Standard-library Python, macOS · Linux · Windows.</div>
+</body></html>

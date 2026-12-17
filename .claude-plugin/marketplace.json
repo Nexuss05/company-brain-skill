@@ -1,0 +1,21 @@
+{
+  "name": "company-brain-skill",
+  "owner": { "name": "Nexuss05", "url": "https://github.com/Nexuss05" },
+  "metadata": {
+    "description": "Claude Code skill and plugin that gives a software house a shared, AI-ready company brain.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "company-brain",
+      "source": "./",
+      "description": "Company rules, clients, projects, people and skills in one vault every AI session knows; automatic worklog to your ticketing system, PM handover, best practices and staffing suggestions.",
+      "version": "1.0.0",
+      "author": { "name": "Nexuss05" },
+      "homepage": "https://github.com/Nexuss05/company-brain-skill",
+      "license": "MIT",
+      "category": "productivity",
+      "keywords": ["second-brain", "software-house", "project-management", "worklog", "staffing", "jira"]
+    }
+  ]
+}

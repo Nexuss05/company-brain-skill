@@ -1,0 +1,4 @@
+interface:
+  display_name: "Company Brain"
+  short_description: "Shared AI-ready brain for a software house"
+  default_prompt: "Use $company-brain to tell me where we are on this project and what to do next."
